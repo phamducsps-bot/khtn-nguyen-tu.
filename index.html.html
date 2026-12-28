@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cổng học tập môn Khoa học tự nhiên Trường THCS Nguyễn Tú">
+<title>Khoa học tự nhiên | THCS Nguyễn Tú</title>
+<style>
+:root{--navy:#123b63;--blue:#1677c8;--cyan:#22b8cf;--green:#169b72;--ink:#17324d;--muted:#60758a;--paper:#f4f8fc;--line:#dce7f0;--white:#fff;--shadow:0 12px 32px rgba(22,62,99,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(1180px,92%);margin:auto}
+.topline{background:#0d2d4b;color:#eaf5ff;font-size:13px;padding:8px 0}.topline .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 3px 16px rgba(15,48,78,.08)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#fff;font-size:25px;font-weight:800}.brand strong{display:block;color:var(--navy);font-size:16px}.brand small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.navlinks{display:flex;align-items:center;gap:19px;font-size:14px;font-weight:700;color:#34536d}.navlinks a:hover{color:var(--blue)}.menuBtn{display:none;border:0;background:#eaf4fc;color:var(--navy);padding:10px 13px;border-radius:10px}
+.hero{background:radial-gradient(circle at 85% 15%,rgba(255,255,255,.2),transparent 28%),linear-gradient(120deg,#103a63 0%,#116eb2 58%,#1ab0b5 100%);color:white;padding:66px 0 58px;overflow:hidden}.heroGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);padding:7px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.4px}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.08;margin:18px 0 14px;letter-spacing:-1.2px}.hero p{max-width:650px;color:#e5f4ff;font-size:17px;margin:0 0 25px}.heroActions{display:flex;gap:12px;flex-wrap:wrap}.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btnLight{background:#fff;color:#14588c}.btnGlass{background:rgba(255,255,255,.13);color:#fff;border:1px solid rgba(255,255,255,.35)}.heroArt{min-height:250px;position:relative;display:grid;place-items:center}.orbit{width:255px;height:255px;border:1px solid rgba(255,255,255,.35);border-radius:50%;display:grid;place-items:center;position:relative;background:rgba(255,255,255,.08)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed rgba(255,255,255,.3);border-radius:50%;inset:22px}.orbit:after{inset:48px}.atom{font-size:100px;filter:drop-shadow(0 12px 12px rgba(0,0,0,.15))}.float{position:absolute;background:#fff;color:#164d79;border-radius:14px;padding:10px 13px;box-shadow:var(--shadow);font-size:13px;font-weight:700}.f1{top:14px;left:0}.f2{right:-4px;top:65px}.f3{bottom:15px;left:20px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-25px;position:relative}.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px 18px;box-shadow:var(--shadow)}.stat b{display:block;font-size:23px;color:var(--blue)}.stat span{font-size:13px;color:var(--muted)}
+section{padding:56px 0}.sectionHead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.kicker{color:var(--green);font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}.sectionHead h2{font-size:clamp(24px,3vw,32px);margin:5px 0 0;color:var(--navy)}.sectionHead p{margin:0;color:var(--muted);max-width:520px;font-size:14px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.grade{border-radius:18px;padding:22px;min-height:190px;position:relative;overflow:hidden;border:1px solid transparent;transition:.2s}.grade:hover,.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.grade h3{font-size:25px;margin:8px 0 5px}.grade p{font-size:13px;margin:0 0 17px;max-width:180px}.grade a{font-size:13px;font-weight:800}.grade .symbol{font-size:32px}.grade:after{content:"";position:absolute;width:115px;height:115px;border-radius:50%;right:-27px;bottom:-38px;background:rgba(255,255,255,.48)}.g6{background:#e6f2ff;color:#145b98;border-color:#c9e2fb}.g7{background:#e8f7ee;color:#20744a;border-color:#cdebd8}.g8{background:#fff2e1;color:#9b5a14;border-color:#f5dfbf}.g9{background:#f1eaff;color:#7047a2;border-color:#dfd0fa}
+.quickGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:#fff;border:1px solid var(--line);border-radius:17px;padding:21px;transition:.2s}.featureIcon{width:46px;height:46px;border-radius:13px;background:#eaf4fc;display:grid;place-items:center;font-size:23px}.feature h3{font-size:17px;margin:13px 0 5px}.feature p{font-size:13px;color:var(--muted);margin:0 0 13px}.textlink{font-size:13px;color:var(--blue);font-weight:800}
+.lessonArea{background:#edf4fa}.lessonGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.lesson{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.tag{display:inline-block;background:#eaf4fc;color:#1769aa;border-radius:99px;padding:4px 9px;font-size:11px;font-weight:800}.lesson h3{font-size:16px;margin:12px 0 6px}.lesson p{font-size:13px;color:var(--muted);margin:0 0 14px}
+.quizBox{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}.quizBox h3{margin:0 0 8px}.question{padding:16px 0;border-top:1px solid var(--line)}.question:first-of-type{border-top:0}.question p{font-weight:700;margin:0 0 10px}.choice{display:block;padding:8px 10px;border:1px solid var(--line);border-radius:10px;margin:7px 0;font-size:14px;cursor:pointer}.choice:hover{background:#f1f8ff}.choice input{margin-right:8px}.quizResult{font-weight:800;margin-top:14px}.quizTools{display:flex;gap:10px;flex-wrap:wrap}
+.resourceBand{background:linear-gradient(120deg,#123b63,#176ca8);color:white;border-radius:22px;padding:30px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px}.resourceBand h2{margin:0 0 6px}.resourceBand p{margin:0;color:#dceeff;font-size:14px}.resourceBand .btn{background:#fff;color:#155b91}
+footer{background:#0d2d4b;color:#e6f2fc;padding:38px 0 22px}.footGrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:25px}.footGrid h3{font-size:15px;margin:0 0 10px}.footGrid p,.footGrid a{font-size:13px;color:#c3d8e9}.footGrid a{display:block;margin:7px 0}.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:25px;padding-top:17px;color:#a9c2d7;font-size:12px;text-align:center}
+.modal{display:none;position:fixed;inset:0;background:rgba(5,25,44,.65);z-index:50;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modalCard{background:#fff;border-radius:18px;max-width:620px;width:100%;max-height:85vh;overflow:auto;padding:24px;position:relative}.close{position:absolute;right:15px;top:12px;border:0;background:#eef4f8;border-radius:9px;padding:7px 10px}.modalCard h2{margin:0 35px 12px 0;color:var(--navy)}.modalCard p,.modalCard li{font-size:14px;color:#526a80}
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:18px 4%;box-shadow:0 12px 20px rgba(0,0,0,.08);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menuBtn{display:block}.heroGrid{grid-template-columns:1fr}.heroArt{min-height:220px}.stats{grid-template-columns:repeat(2,1fr)}.grid4{grid-template-columns:repeat(2,1fr)}.quickGrid,.lessonGrid{grid-template-columns:repeat(2,1fr)}.footGrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.topline .wrap{justify-content:center;text-align:center}.hero{padding:45px 0 48px}.hero p{font-size:15px}.heroArt{min-height:190px}.orbit{width:190px;height:190px}.atom{font-size:75px}.float{font-size:11px;padding:8px}.stats{gap:9px}.stat{padding:13px}.stat b{font-size:20px}.grid4,.quickGrid,.lessonGrid{grid-template-columns:1fr}.grade{min-height:155px}.sectionHead{display:block}.sectionHead p{margin-top:10px}.resourceBand{grid-template-columns:1fr;padding:23px}.footGrid{grid-template-columns:1fr}section{padding:42px 0}}
+</style>
+</head>
+<body>
+<div class="topline"><div class="wrap"><span>TRƯỜNG THCS NGUYỄN TÚ · MÔN KHOA HỌC TỰ NHIÊN</span><span>HỌC TẬP · KHÁM PHÁ · SÁNG TẠO</span></div></div>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home"><div class="logo">K</div><div><strong>KHOA HỌC TỰ NHIÊN</strong><small>TRƯỜNG THCS NGUYỄN TÚ</small></div></a>
+  <nav class="navlinks" id="navlinks">
+   <a href="#home">Trang chủ</a><a href="#grades">Khối lớp</a><a href="#resources">Học liệu</a><a href="#quiz">Luyện tập</a><a href="#stem">STEM</a>
+  </nav>
+  <button class="menuBtn" onclick="document.getElementById('navlinks').classList.toggle('open')" aria-label="Mở menu">☰ Menu</button>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap heroGrid">
+  <div>
+   <span class="eyebrow">✦ CỔNG HỌC TẬP TRỰC TUYẾN</span>
+   <h1>Khám phá thế giới<br>khoa học quanh em</h1>
+   <p>Không gian học tập Khoa học tự nhiên dành cho học sinh khối 6, 7, 8, 9. Cùng tìm hiểu kiến thức, thực hành thí nghiệm và sáng tạo mỗi ngày.</p>
+   <div class="heroActions"><a class="btn btnLight" href="#grades">Bắt đầu học tập →</a><a class="btn btnGlass" href="#resources">Khám phá học liệu</a></div>
+  </div>
+  <div class="heroArt" aria-hidden="true"><div class="orbit"><div class="atom">⚛</div></div><div class="float f1">🧪 Thí nghiệm</div><div class="float f2">🌱 Sinh học</div><div class="float f3">⚡ Vật lí · Hóa học</div></div>
+ </div>
+</section>
+<div class="wrap stats">
+ <div class="stat"><b>04</b><span>Khối lớp THCS</span></div><div class="stat"><b>07</b><span>Nhóm học liệu</span></div><div class="stat"><b>24/7</b><span>Chủ động tự học</span></div><div class="stat"><b>STEM</b><span>Học qua trải nghiệm</span></div>
+</div>
+<section id="grades">
+ <div class="wrap">
+  <div class="sectionHead"><div><div class="kicker">Chọn hành trình học tập</div><h2>Học KHTN theo khối lớp</h2></div><p>Chọn khối lớp của em để xem nội dung học tập, bài luyện tập và học liệu tương ứng.</p></div>
+  <div class="grid4">
+   <article class="grade g6"><div class="symbol">🔬</div><h3>KHTN 6</h3><p>Bước đầu khám phá thế giới tự nhiên.</p><a href="#lesson6">Vào học khối 6 →</a></article>
+   <article class="grade g7"><div class="symbol">🌿</div><h3>KHTN 7</h3><p>Tìm hiểu quy luật và hiện tượng tự nhiên.</p><a href="#lesson7">Vào học khối 7 →</a></article>
+   <article class="grade g8"><div class="symbol">⚗️</div><h3>KHTN 8</h3><p>Thực hành, phân tích và vận dụng kiến thức.</p><a href="#lesson8">Vào học khối 8 →</a></article>
+   <article class="grade g9"><div class="symbol">🧬</div><h3>KHTN 9</h3><p>Vận dụng khoa học và định hướng tương lai.</p><a href="#lesson9">Vào học khối 9 →</a></article>
+  </div>
+ </div>
+</section>
+<section id="resources" style="background:#fff">
+ <div class="wrap">
+  <div class="sectionHead"><div><div class="kicker">Học liệu số</div><h2>Không gian khám phá khoa học</h2></div><p>Các khu vực học tập được tổ chức để học sinh dễ tìm kiếm và sử dụng.</p></div>
+  <div class="quickGrid">
+   <article class="feature"><div class="featureIcon">🎬</div><h3>Thư viện video</h3><p>Video bài giảng, thí nghiệm và hiện tượng khoa học.</p><a class="textlink" href="https://www.youtube.com/" target="_blank" rel="noopener">Mở YouTube ↗</a></article>
+   <article class="feature"><div class="featureIcon">🧪</div><h3>Phòng thí nghiệm ảo</h3><p>Khám phá mô phỏng tương tác Vật lí, Hóa học và khoa học.</p><a class="textlink" href="https://phet.colorado.edu/vi/" target="_blank" rel="noopener">Khám phá PhET ↗</a></article>
+   <article class="feature"><div class="featureIcon">🧠</div><h3>Sơ đồ tư duy</h3><p>Hệ thống hóa kiến thức bằng sơ đồ và infographic.</p><a class="textlink" href="#lesson6">Xem học liệu mẫu ↓</a></article>
+   <article class="feature"><div class="featureIcon">🎮</div><h3>Trò chơi học tập</h3><p>Ôn luyện kiến thức thông qua hoạt động tương tác.</p><a class="textlink" href="https://wordwall.net/" target="_blank" rel="noopener">Mở Wordwall ↗</a></article>
+   <article class="feature"><div class="featureIcon">📚</div><h3>Tài liệu học tập</h3><p>Phiếu học tập, đề cương và tài liệu do giáo viên chia sẻ.</p><a class="textlink" href="https://drive.google.com/" target="_blank" rel="noopener">Mở Google Drive ↗</a></article>
+   <article class="feature"><div class="featureIcon">📊</div><h3>Theo dõi tiến độ</h3><p>Ghi nhận kết quả luyện tập và tự đánh giá quá trình học.</p><a class="textlink" href="#progress">Xem hướng dẫn ↓</a></article>
+  </div>
+ </div>
+</section>
+<section class="lessonArea" id="lessons">
+ <div class="wrap">
+  <div class="sectionHead"><div><div class="kicker">Bài học tiêu biểu</div><h2>Góc học tập theo khối</h2></div><p>Đây là các thẻ nội dung mẫu. Giáo viên bổ sung đường dẫn bài học và học liệu chính thức theo phân phối chương trình.</p></div>
+  <div class="lessonGrid">
+   <article class="lesson" id="lesson6"><span class="tag">KHTN 6</span><h3>Khám phá khoa học tự nhiên</h3><p>Làm quen với các lĩnh vực khoa học, quan sát, đo lường và thực hành an toàn.</p><a class="textlink" href="https://www.google.com/search?q=KHTN+6+K%E1%BA%BFt+n%E1%BB%91i+tri+th%E1%BB%A9c" target="_blank" rel="noopener">Tra cứu học liệu →</a></article>
+   <article class="lesson" id="lesson7"><span class="tag">KHTN 7</span><h3>Khám phá các quy luật tự nhiên</h3><p>Tìm hiểu chất, năng lượng, sinh vật và các hiện tượng trong đời sống.</p><a class="textlink" href="https://www.google.com/search?q=KHTN+7+K%E1%BA%BFt+n%E1%BB%91i+tri+th%E1%BB%A9c" target="_blank" rel="noopener">Tra cứu học liệu →</a></article>
+   <article class="lesson" id="lesson8"><span class="tag">KHTN 8</span><h3>Thực hành và vận dụng</h3><p>Phân tích hiện tượng, thực hành thí nghiệm và giải quyết vấn đề thực tiễn.</p><a class="textlink" href="https://www.google.com/search?q=KHTN+8+K%E1%BA%BFt+n%E1%BB%91i+tri+th%E1%BB%A9c" target="_blank" rel="noopener">Tra cứu học liệu →</a></article>
+   <article class="lesson" id="lesson9"><span class="tag">KHTN 9</span><h3>Chinh phục kiến thức khoa học</h3><p>Hệ thống hóa kiến thức, luyện tập định lượng và vận dụng vào thực tiễn.</p><a class="textlink" href="https://www.google.com/search?q=KHTN+9+K%E1%BA%BFt+n%E1%BB%91i+tri+th%E1%BB%A9c" target="_blank" rel="noopener">Tra cứu học liệu →</a></article>
+   <article class="lesson"><span class="tag">DÀNH CHO MỌI KHỐI</span><h3>Ôn tập và củng cố</h3><p>Hệ thống câu hỏi theo chủ đề, mức độ nhận thức và yêu cầu cần đạt.</p><a class="textlink" href="#quiz">Làm bài luyện tập ↓</a></article>
+   <article class="lesson"><span class="tag">HỌC LIỆU SỐ</span><h3>Thí nghiệm và mô phỏng</h3><p>Quan sát, dự đoán, thử nghiệm và rút ra kết luận khoa học.</p><a class="textlink" href="https://phet.colorado.edu/vi/" target="_blank" rel="noopener">Mở phòng thí nghiệm →</a></article>
+  </div>
+ </div>
+</section>
+<section id="quiz">
+ <div class="wrap">
+  <div class="sectionHead"><div><div class="kicker">Tự kiểm tra kiến thức</div><h2>Bài luyện tập nhanh</h2></div><p>Thử sức với câu hỏi mẫu. Chọn đáp án và xem kết quả ngay sau khi nộp bài.</p></div>
+  <div class="quizBox">
+   <h3>Kiểm tra kiến thức Khoa học tự nhiên</h3><p style="color:var(--muted);font-size:13px;margin-top:0">Bài luyện tập minh họa gồm 4 câu hỏi.</p>
+   <form id="quizForm">
+    <div class="question"><p>1. Đơn vị đo cường độ dòng điện là gì?</p><label class="choice"><input type="radio" name="q1" value="0"> Vôn (V)</label><label class="choice"><input type="radio" name="q1" value="1"> Ampe (A)</label><label class="choice"><input type="radio" name="q1" value="2"> Ôm (Ω)</label></div>
+    <div class="question"><p>2. Cơ quan nào là nơi diễn ra chủ yếu quá trình quang hợp ở thực vật?</p><label class="choice"><input type="radio" name="q2" value="0"> Lá cây</label><label class="choice"><input type="radio" name="q2" value="1"> Rễ cây</label><label class="choice"><input type="radio" name="q2" value="2"> Hoa</label></div>
+    <div class="question"><p>3. Công thức tính cường độ dòng điện theo định luật Ohm là:</p><label class="choice"><input type="radio" name="q3" value="0"> I = U/R</label><label class="choice"><input type="radio" name="q3" value="1"> I = U × R</label><label class="choice"><input type="radio" name="q3" value="2"> I = R/U</label></div>
+    <div class="question"><p>4. Nước tinh khiết ở áp suất khí quyển tiêu chuẩn đông đặc ở nhiệt độ nào?</p><label class="choice"><input type="radio" name="q4" value="0"> 100°C</label><label class="choice"><input type="radio" name="q4" value="1"> 50°C</label><label class="choice"><input type="radio" name="q4" value="2"> 0°C</label></div>
+    <div class="quizTools"><button class="btn" style="background:var(--blue);color:white" type="submit">Nộp bài và xem điểm</button><button class="btn" style="background:#edf4fa;color:#31536e" type="reset" onclick="document.getElementById('quizResult').textContent=''">Làm lại</button></div>
+    <div id="quizResult" class="quizResult" aria-live="polite"></div>
+   </form>
+  </div>
+ </div>
+</section>
+<section id="stem" style="background:#fff">
+ <div class="wrap">
+  <div class="sectionHead"><div><div class="kicker">Học qua trải nghiệm</div><h2>Góc STEM – Sáng tạo khoa học</h2></div><p>Khuyến khích học sinh vận dụng kiến thức để thiết kế, chế tạo và giới thiệu sản phẩm.</p></div>
+  <div class="quickGrid">
+   <article class="feature"><div class="featureIcon">💧</div><h3>Bể lọc nước gia đình</h3><p>Tìm hiểu vật liệu lọc, thiết kế mô hình và đánh giá hiệu quả lọc.</p><span class="tag">Môi trường</span></article>
+   <article class="feature"><div class="featureIcon">🧲</div><h3>Chế tạo nam châm điện</h3><p>Khám phá tác dụng từ của dòng điện qua mô hình thực hành an toàn.</p><span class="tag">Điện – Từ</span></article>
+   <article class="feature"><div class="featureIcon">♻️</div><h3>Gạch sinh thái</h3><p>Đề xuất giải pháp tái sử dụng vật liệu và giảm rác thải nhựa.</p><span class="tag">Sáng tạo xanh</span></article>
+  </div>
+ </div>
+</section>
+<section id="progress">
+ <div class="wrap">
+  <div class="resourceBand"><div><h2>Chủ động học tập mỗi ngày</h2><p>Hoàn thành bài học, luyện tập thường xuyên và trao đổi với giáo viên để tiến bộ từng ngày.</p></div><a class="btn" href="https://forms.google.com/" target="_blank" rel="noopener">Mở bài tập trực tuyến ↗</a></div>
+  <p style="font-size:12px;color:var(--muted);margin:14px 2px 0">Thông tin tiến độ và điểm số cá nhân chỉ được ghi nhận khi giáo viên triển khai biểu mẫu và hệ thống quản lý phù hợp. Trang HTML mẫu này không tự lưu hồ sơ học sinh.</p>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="footGrid">
+   <div><h3>KHOA HỌC TỰ NHIÊN – THCS NGUYỄN TÚ</h3><p>Cổng học tập trực tuyến hỗ trợ học sinh THCS học tập, khám phá và vận dụng kiến thức Khoa học tự nhiên.</p></div>
+   <div><h3>LIÊN KẾT HỌC TẬP</h3><a href="#grades">KHTN khối 6–9</a><a href="#resources">Thư viện học liệu</a><a href="#quiz">Luyện tập trực tuyến</a><a href="#stem">Góc STEM</a></div>
+   <div><h3>TÀI NGUYÊN</h3><a href="https://phet.colorado.edu/vi/" target="_blank" rel="noopener">PhET – Mô phỏng khoa học</a><a href="https://drive.google.com/" target="_blank" rel="noopener">Google Drive</a><a href="https://forms.google.com/" target="_blank" rel="noopener">Google Forms</a></div>
+  </div>
+  <div class="copyright">© <span id="year"></span> Trường THCS Nguyễn Tú · Website học tập môn Khoa học tự nhiên</div>
+ </div>
+</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('quizForm').addEventListener('submit',function(e){
+ e.preventDefault();const key={q1:'1',q2:'0',q3:'0',q4:'2'};let score=0,answered=0;
+ Object.keys(key).forEach(k=>{const v=this.querySelector('input[name="'+k+'"]:checked');if(v){answered++;if(v.value===key[k])score++;}});
+ const result=document.getElementById('quizResult');
+ if(answered<4){result.style.color='#b45309';result.textContent='Em hãy trả lời đủ 4 câu trước khi nộp bài.';return;}
+ result.style.color='#087b58';result.textContent='Kết quả: '+score+'/4 câu đúng ('+(score*2.5).toFixed(1)+'/10 điểm). Hãy xem lại những câu chưa chính xác và thử lại nhé!';
+});
+</script>
+</body>
+</html>
